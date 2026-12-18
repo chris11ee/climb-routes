@@ -10,33 +10,52 @@
  "road_sections": [
   {
    "start_m": 0.0,
-   "end_m": 182.56,
+   "end_m": 183.0,
    "surface": "asphalt",
-   "width_m": 6.0
+   "width_m": 6.0,
+   "sidewalk": "none"
   },
   {
-   "start_m": 182.56,
-   "end_m": 212.87,
+   "start_m": 183.0,
+   "end_m": 213.0,
    "surface": "paving_stones",
-   "width_m": 6.0
+   "width_m": 6.0,
+   "sidewalk": "none"
   },
   {
-   "start_m": 212.87,
-   "end_m": 319.66,
+   "start_m": 213.0,
+   "end_m": 320.0,
    "surface": "asphalt",
-   "width_m": 6.0
+   "width_m": 6.0,
+   "sidewalk": "none"
   },
   {
-   "start_m": 319.66,
-   "end_m": 343.37,
+   "start_m": 320.0,
+   "end_m": 344.0,
    "surface": "paving_stones",
-   "width_m": 6.0
+   "width_m": 6.0,
+   "sidewalk": "none"
   },
   {
-   "start_m": 343.37,
+   "start_m": 344.0,
+   "end_m": 525.0,
+   "surface": "asphalt",
+   "width_m": 6.0,
+   "sidewalk": "none"
+  },
+  {
+   "start_m": 525.0,
+   "end_m": 989.0,
+   "surface": "asphalt",
+   "width_m": 6.0,
+   "sidewalk": "right"
+  },
+  {
+   "start_m": 989.0,
    "end_m": 1540.0,
    "surface": "asphalt",
-   "width_m": 6.0
+   "width_m": 6.0,
+   "sidewalk": "none"
   }
  ],
  "segments": [
@@ -1595,6 +1614,622 @@
    "distance_m": 1540.0,
    "altitude_m": 123.64,
    "curvature_per_m": -0.000159
+  }
+ ],
+ "side_roads": [
+  {
+   "at_m": 182.56,
+   "width_m": 6.0,
+   "surface": "paving_stones",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": -0.04,
+     "altitude_m": 77.31
+    },
+    {
+     "ahead_m": 2.38,
+     "left_m": -3.26,
+     "altitude_m": 77.36
+    },
+    {
+     "ahead_m": 4.84,
+     "left_m": -6.41,
+     "altitude_m": 77.45
+    },
+    {
+     "ahead_m": 7.3,
+     "left_m": -9.56,
+     "altitude_m": 77.58
+    },
+    {
+     "ahead_m": 9.77,
+     "left_m": -12.72,
+     "altitude_m": 77.71
+    },
+    {
+     "ahead_m": 11.41,
+     "left_m": -16.35,
+     "altitude_m": 77.84
+    },
+    {
+     "ahead_m": 12.19,
+     "left_m": -18.19,
+     "altitude_m": 77.88
+    }
+   ]
+  },
+  {
+   "at_m": 201.12,
+   "width_m": 6.0,
+   "surface": "paving_stones",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": 0.04,
+     "altitude_m": 76.82
+    },
+    {
+     "ahead_m": -1.59,
+     "left_m": -3.62,
+     "altitude_m": 76.97
+    },
+    {
+     "ahead_m": -3.23,
+     "left_m": -7.27,
+     "altitude_m": 77.2
+    },
+    {
+     "ahead_m": -4.87,
+     "left_m": -10.92,
+     "altitude_m": 77.44
+    },
+    {
+     "ahead_m": -6.49,
+     "left_m": -14.58,
+     "altitude_m": 77.65
+    },
+    {
+     "ahead_m": -8.1,
+     "left_m": -18.24,
+     "altitude_m": 77.79
+    }
+   ]
+  },
+  {
+   "at_m": 332.06,
+   "width_m": 3.5,
+   "surface": "paving_stones",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": -0.05,
+     "altitude_m": 74.77
+    },
+    {
+     "ahead_m": -0.15,
+     "left_m": -4.05,
+     "altitude_m": 74.82
+    },
+    {
+     "ahead_m": -0.48,
+     "left_m": -8.03,
+     "altitude_m": 74.86
+    },
+    {
+     "ahead_m": -1.48,
+     "left_m": -11.9,
+     "altitude_m": 74.84
+    },
+    {
+     "ahead_m": -2.31,
+     "left_m": -15.81,
+     "altitude_m": 74.79
+    },
+    {
+     "ahead_m": -3.05,
+     "left_m": -19.74,
+     "altitude_m": 74.75
+    },
+    {
+     "ahead_m": -3.23,
+     "left_m": -20.72,
+     "altitude_m": 74.75
+    }
+   ]
+  },
+  {
+   "at_m": 339.23,
+   "width_m": 2.8,
+   "surface": "paving_stones",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": 0.0,
+     "altitude_m": 74.76
+    },
+    {
+     "ahead_m": -0.11,
+     "left_m": 4.0,
+     "altitude_m": 74.66
+    },
+    {
+     "ahead_m": 0.19,
+     "left_m": 7.99,
+     "altitude_m": 74.53
+    },
+    {
+     "ahead_m": 0.58,
+     "left_m": 11.97,
+     "altitude_m": 74.42
+    }
+   ]
+  },
+  {
+   "at_m": 395.42,
+   "width_m": 3.5,
+   "surface": "asphalt",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": 0.04,
+     "altitude_m": 75.96
+    },
+    {
+     "ahead_m": 0.05,
+     "left_m": -3.96,
+     "altitude_m": 76.0
+    },
+    {
+     "ahead_m": 0.07,
+     "left_m": -7.96,
+     "altitude_m": 76.1
+    },
+    {
+     "ahead_m": 0.09,
+     "left_m": -11.96,
+     "altitude_m": 76.23
+    },
+    {
+     "ahead_m": 0.11,
+     "left_m": -15.96,
+     "altitude_m": 76.4
+    }
+   ]
+  },
+  {
+   "at_m": 397.9,
+   "width_m": 3.5,
+   "surface": "asphalt",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": -0.02,
+     "altitude_m": 76.06
+    },
+    {
+     "ahead_m": 1.5,
+     "left_m": 3.69,
+     "altitude_m": 76.07
+    },
+    {
+     "ahead_m": 3.04,
+     "left_m": 7.38,
+     "altitude_m": 76.03
+    },
+    {
+     "ahead_m": 4.75,
+     "left_m": 10.99,
+     "altitude_m": 75.91
+    },
+    {
+     "ahead_m": 6.81,
+     "left_m": 14.42,
+     "altitude_m": 75.8
+    },
+    {
+     "ahead_m": 8.86,
+     "left_m": 17.85,
+     "altitude_m": 75.69
+    },
+    {
+     "ahead_m": 10.92,
+     "left_m": 21.28,
+     "altitude_m": 75.59
+    },
+    {
+     "ahead_m": 12.97,
+     "left_m": 24.72,
+     "altitude_m": 75.49
+    },
+    {
+     "ahead_m": 14.89,
+     "left_m": 28.22,
+     "altitude_m": 75.42
+    },
+    {
+     "ahead_m": 16.71,
+     "left_m": 31.77,
+     "altitude_m": 75.35
+    },
+    {
+     "ahead_m": 17.37,
+     "left_m": 35.71,
+     "altitude_m": 75.26
+    },
+    {
+     "ahead_m": 18.04,
+     "left_m": 39.66,
+     "altitude_m": 75.15
+    },
+    {
+     "ahead_m": 18.86,
+     "left_m": 43.57,
+     "altitude_m": 75.02
+    },
+    {
+     "ahead_m": 19.91,
+     "left_m": 47.43,
+     "altitude_m": 74.92
+    },
+    {
+     "ahead_m": 20.96,
+     "left_m": 51.28,
+     "altitude_m": 74.84
+    },
+    {
+     "ahead_m": 22.01,
+     "left_m": 55.14,
+     "altitude_m": 74.81
+    }
+   ]
+  },
+  {
+   "at_m": 850.23,
+   "width_m": 2.8,
+   "surface": "gravel",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": 0.03,
+     "altitude_m": 100.09
+    },
+    {
+     "ahead_m": -2.89,
+     "left_m": 2.79,
+     "altitude_m": 99.91
+    },
+    {
+     "ahead_m": -5.78,
+     "left_m": 5.56,
+     "altitude_m": 99.72
+    },
+    {
+     "ahead_m": -9.34,
+     "left_m": 7.37,
+     "altitude_m": 99.64
+    },
+    {
+     "ahead_m": -12.88,
+     "left_m": 9.23,
+     "altitude_m": 99.78
+    },
+    {
+     "ahead_m": -16.2,
+     "left_m": 11.46,
+     "altitude_m": 100.15
+    },
+    {
+     "ahead_m": -19.16,
+     "left_m": 14.16,
+     "altitude_m": 100.5
+    }
+   ]
+  },
+  {
+   "at_m": 928.07,
+   "width_m": 2.8,
+   "surface": "asphalt",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": 0.0,
+     "altitude_m": 104.58
+    },
+    {
+     "ahead_m": -2.09,
+     "left_m": -3.41,
+     "altitude_m": 104.28
+    },
+    {
+     "ahead_m": -4.94,
+     "left_m": -6.02,
+     "altitude_m": 103.71
+    },
+    {
+     "ahead_m": -8.46,
+     "left_m": -7.91,
+     "altitude_m": 103.05
+    },
+    {
+     "ahead_m": -11.99,
+     "left_m": -9.8,
+     "altitude_m": 102.42
+    },
+    {
+     "ahead_m": -15.61,
+     "left_m": -11.51,
+     "altitude_m": 101.84
+    },
+    {
+     "ahead_m": -19.22,
+     "left_m": -13.21,
+     "altitude_m": 101.34
+    },
+    {
+     "ahead_m": -20.13,
+     "left_m": -13.64,
+     "altitude_m": 101.25
+    }
+   ]
+  },
+  {
+   "at_m": 1163.55,
+   "width_m": 2.8,
+   "surface": "gravel",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": 0.03,
+     "altitude_m": 116.92
+    },
+    {
+     "ahead_m": -3.1,
+     "left_m": 2.56,
+     "altitude_m": 116.84
+    },
+    {
+     "ahead_m": -6.21,
+     "left_m": 5.08,
+     "altitude_m": 116.94
+    },
+    {
+     "ahead_m": -9.64,
+     "left_m": 7.13,
+     "altitude_m": 117.38
+    },
+    {
+     "ahead_m": -13.11,
+     "left_m": 9.12,
+     "altitude_m": 117.87
+    },
+    {
+     "ahead_m": -16.58,
+     "left_m": 11.11,
+     "altitude_m": 118.29
+    },
+    {
+     "ahead_m": -20.16,
+     "left_m": 12.85,
+     "altitude_m": 118.61
+    },
+    {
+     "ahead_m": -23.92,
+     "left_m": 14.21,
+     "altitude_m": 118.75
+    }
+   ]
+  },
+  {
+   "at_m": 1230.94,
+   "width_m": 2.8,
+   "surface": "asphalt",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": 0.03,
+     "altitude_m": 118.65
+    },
+    {
+     "ahead_m": -3.27,
+     "left_m": -2.28,
+     "altitude_m": 118.63
+    },
+    {
+     "ahead_m": -6.56,
+     "left_m": -4.56,
+     "altitude_m": 118.64
+    },
+    {
+     "ahead_m": -9.95,
+     "left_m": -6.67,
+     "altitude_m": 118.72
+    },
+    {
+     "ahead_m": -13.47,
+     "left_m": -8.56,
+     "altitude_m": 118.85
+    },
+    {
+     "ahead_m": -17.18,
+     "left_m": -10.01,
+     "altitude_m": 119.02
+    },
+    {
+     "ahead_m": -21.1,
+     "left_m": -10.85,
+     "altitude_m": 119.19
+    },
+    {
+     "ahead_m": -25.02,
+     "left_m": -11.61,
+     "altitude_m": 119.37
+    },
+    {
+     "ahead_m": -29.02,
+     "left_m": -11.76,
+     "altitude_m": 119.56
+    },
+    {
+     "ahead_m": -33.02,
+     "left_m": -11.9,
+     "altitude_m": 119.72
+    },
+    {
+     "ahead_m": -37.01,
+     "left_m": -12.03,
+     "altitude_m": 119.83
+    },
+    {
+     "ahead_m": -41.01,
+     "left_m": -12.17,
+     "altitude_m": 119.96
+    },
+    {
+     "ahead_m": -45.01,
+     "left_m": -12.37,
+     "altitude_m": 120.11
+    },
+    {
+     "ahead_m": -48.99,
+     "left_m": -12.67,
+     "altitude_m": 120.25
+    },
+    {
+     "ahead_m": -52.97,
+     "left_m": -13.09,
+     "altitude_m": 120.42
+    },
+    {
+     "ahead_m": -56.86,
+     "left_m": -14.0,
+     "altitude_m": 120.6
+    }
+   ]
+  },
+  {
+   "at_m": 1247.99,
+   "width_m": 2.8,
+   "surface": "paving_stones",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": -0.07,
+     "altitude_m": 118.92
+    },
+    {
+     "ahead_m": 2.72,
+     "left_m": 2.87,
+     "altitude_m": 118.95
+    },
+    {
+     "ahead_m": 5.43,
+     "left_m": 5.81,
+     "altitude_m": 119.02
+    },
+    {
+     "ahead_m": 8.26,
+     "left_m": 8.64,
+     "altitude_m": 119.1
+    },
+    {
+     "ahead_m": 11.18,
+     "left_m": 11.37,
+     "altitude_m": 119.15
+    },
+    {
+     "ahead_m": 11.91,
+     "left_m": 12.05,
+     "altitude_m": 119.16
+    }
+   ]
+  },
+  {
+   "at_m": 1389.77,
+   "width_m": 2.8,
+   "surface": "gravel",
+   "points": [
+    {
+     "ahead_m": 0.0,
+     "left_m": -0.03,
+     "altitude_m": 121.43
+    },
+    {
+     "ahead_m": -0.22,
+     "left_m": -4.03,
+     "altitude_m": 121.45
+    },
+    {
+     "ahead_m": -0.45,
+     "left_m": -8.02,
+     "altitude_m": 121.56
+    },
+    {
+     "ahead_m": -0.67,
+     "left_m": -12.01,
+     "altitude_m": 121.72
+    },
+    {
+     "ahead_m": -0.54,
+     "left_m": -15.99,
+     "altitude_m": 121.91
+    },
+    {
+     "ahead_m": -0.02,
+     "left_m": -19.96,
+     "altitude_m": 122.1
+    },
+    {
+     "ahead_m": 0.5,
+     "left_m": -23.93,
+     "altitude_m": 122.25
+    },
+    {
+     "ahead_m": 1.02,
+     "left_m": -27.89,
+     "altitude_m": 122.38
+    },
+    {
+     "ahead_m": 1.58,
+     "left_m": -31.85,
+     "altitude_m": 122.46
+    },
+    {
+     "ahead_m": 2.24,
+     "left_m": -35.8,
+     "altitude_m": 122.5
+    },
+    {
+     "ahead_m": 2.9,
+     "left_m": -39.74,
+     "altitude_m": 122.55
+    },
+    {
+     "ahead_m": 3.56,
+     "left_m": -43.69,
+     "altitude_m": 122.6
+    },
+    {
+     "ahead_m": 4.22,
+     "left_m": -47.63,
+     "altitude_m": 122.66
+    },
+    {
+     "ahead_m": 4.89,
+     "left_m": -51.58,
+     "altitude_m": 122.75
+    },
+    {
+     "ahead_m": 5.48,
+     "left_m": -55.53,
+     "altitude_m": 122.84
+    },
+    {
+     "ahead_m": 5.89,
+     "left_m": -59.51,
+     "altitude_m": 122.92
+    }
+   ]
   }
  ]
 }
